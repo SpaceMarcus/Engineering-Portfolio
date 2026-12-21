@@ -1,6 +1,8 @@
 # SOLIS-1 · Orbital thermal control
 
-SOLIS-1 is a 1U radiation dosimeter concept. Two battery modules sit against the nadir deck, below the power board, avionics and detector. This study asks whether a scheduled heater can keep the batteries ready to charge, and which hardware still limits cold operation.
+SOLIS-1 is a 1U radiation dosimeter concept. Two battery modules sit against the nadir deck, below the power board, avionics and detector.
+
+I developed **PyChandra**, a Python tool for spacecraft thermal analysis. I used it to simulate heat transfer through the spacecraft, size the battery heater and identify the coldest point on the avionics board.
 
 [Portfolio](../Engineering_Portfolio.pdf) · [STEP assembly](SOLIS-1.step) · [PyChandra model](SOLIS-1.json) · [Orbital data](data/orbit.csv) · [ParaView archive](data/midplanes.zip) · [Verification](benchmark/)
 

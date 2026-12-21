@@ -6,7 +6,9 @@
 
 ## SOLIS-1 · Thermal control of a 1U CubeSat
 
-How much heat does a battery need through a 36-minute eclipse? In a simulated 500 km polar orbit, a timed **0.75 W heater** raised the minimum battery temperature from **−10.1 to 14.5 °C**. The avionics board still fell below its design limit near a mounting rail. Reducing the conductance of the thermal strap recovered 1.8 K at the coldest point.
+I developed **PyChandra**, a Python tool for spacecraft thermal analysis. I used it to study how a 36-minute eclipse affects the batteries in SOLIS-1.
+
+In a simulated 500 km polar orbit, a timed **0.75 W heater** raised the minimum battery temperature from **−10.1 to 14.5 °C**. The avionics board still fell below its design limit near a mounting rail. Reducing the conductance of the thermal strap recovered 1.8 K at the coldest point.
 
 [![Temperature fields on the SOLIS-1 midplane mesh in sunlight, eclipse, cutaway and continuous sunlight](solis/figures/03-midplanes.png)](solis/)
 
