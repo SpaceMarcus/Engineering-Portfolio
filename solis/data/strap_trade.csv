@@ -1,0 +1,21 @@
+case,strap_W_per_K,part,min_degC,max_degC,cycles
+Cold / heated,0.16,PCB AV,-21.1826,5.6889,20
+Cold / heated,0.16,Detector,-11.3186,2.8149,20
+Cold / heated,0.16,Battery A,14.4943,19.6664,20
+Cold / heated,0.16,Battery B,14.5299,19.7832,20
+Cold / heated,0.16,OBC,-12.1883,2.3705,20
+Cold / heated,0.04,PCB AV,-19.3442,5.7155,20
+Cold / heated,0.04,Detector,-11.1067,2.8329,20
+Cold / heated,0.04,Battery A,14.5425,19.7163,20
+Cold / heated,0.04,Battery B,14.5733,19.828,20
+Cold / heated,0.04,OBC,-11.9383,2.3627,20
+Hot / passive,0.16,PCB AV,14.774,28.0236,14
+Hot / passive,0.16,Detector,18.1776,27.6044,14
+Hot / passive,0.16,Battery A,19.0793,19.1846,14
+Hot / passive,0.16,Battery B,19.115,19.219,14
+Hot / passive,0.16,OBC,18.6714,23.019,14
+Hot / passive,0.04,PCB AV,14.7736,28.0169,14
+Hot / passive,0.04,Detector,18.1782,27.6049,14
+Hot / passive,0.04,Battery A,19.0779,19.1831,14
+Hot / passive,0.04,Battery B,19.1138,19.2177,14
+Hot / passive,0.04,OBC,18.6716,23.0093,14

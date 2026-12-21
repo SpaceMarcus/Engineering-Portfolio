@@ -1,0 +1,193 @@
+case,part,min_degC,max_degC,t_min_s,t_max_s,coldest_cell,hottest_cell
+cold_passive,Solar -Y,-30.02554,-5.07268,4110.0,1740.0,Solar -Y.020,Solar -Y.043
+cold_passive,Solar +X,-29.37749,15.7066,3900.0,4680.0,Solar +X.022,Solar +X.028
+cold_passive,Solar +Y,-29.94677,-5.12644,4080.0,1740.0,Solar +Y.022,Solar +Y.048
+cold_passive,Solar -X,-30.30585,28.33214,4200.0,1620.0,Solar -X.028,Solar -X.028
+cold_passive,Rail 1,-26.31095,-2.30325,4020.0,1740.0,Rail 1.008,Rail 1.002
+cold_passive,Rail 2,-25.96216,-7.13599,3900.0,1770.0,Rail 2.008,Rail 2.001
+cold_passive,Rail 3,-25.92221,-7.14504,3900.0,1770.0,Rail 3.008,Rail 3.001
+cold_passive,Rail 4,-25.89955,-2.35201,4020.0,1740.0,Rail 4.008,Rail 4.002
+cold_passive,Deck +Z,-25.9265,-4.5609,4020.0,1740.0,Deck +Z.001,Deck +Z.001
+cold_passive,Top rim -Y,-26.02341,-3.6248,3990.0,1740.0,Top rim -Y.001,Top rim -Y.001
+cold_passive,Top rim +X,-25.82256,-7.48394,3930.0,1770.0,Top rim +X.001,Top rim +X.001
+cold_passive,Top rim +Y,-25.76944,-3.66447,3930.0,1740.0,Top rim +Y.001,Top rim +Y.006
+cold_passive,Top rim -X,-26.11758,-3.16564,4020.0,1740.0,Top rim -X.006,Top rim -X.004
+cold_passive,Base -Z,-24.39457,-4.08949,3930.0,1740.0,Base -Z.001,Base -Z.001
+cold_passive,Base rim -Y,-25.1061,-3.38648,3960.0,1740.0,Base rim -Y.001,Base rim -Y.001
+cold_passive,Base rim +X,-25.00314,-7.15579,3900.0,1770.0,Base rim +X.001,Base rim +X.001
+cold_passive,Base rim +Y,-25.0153,-3.41554,3960.0,1740.0,Base rim +Y.006,Base rim +Y.006
+cold_passive,Base rim -X,-25.1659,-2.93193,3990.0,1740.0,Base rim -X.006,Base rim -X.004
+cold_passive,Antenna ceramic,-25.9115,-5.58176,4020.0,1260.0,Antenna ceramic.021,Antenna ceramic.012
+cold_passive,S-band patch,-25.63792,-5.29472,4020.0,1230.0,S-band patch.007,S-band patch.003
+cold_passive,Battery A,-10.11595,-9.05158,5220.0,2610.0,Battery A.014,Battery A.015
+cold_passive,Battery B,-10.09282,-9.0484,5040.0,2520.0,Battery B.010,Battery B.010
+cold_passive,PCB EPS,-23.18248,-3.43163,4050.0,1770.0,PCB EPS.050,PCB EPS.050
+cold_passive,EPS post 1,-23.06558,-3.79211,3990.0,1770.0,EPS post 1.001,EPS post 1.003
+cold_passive,EPS post 2,-22.9324,-5.9621,3930.0,1770.0,EPS post 2.001,EPS post 2.003
+cold_passive,EPS post 3,-23.01916,-5.99802,3930.0,1770.0,EPS post 3.001,EPS post 3.003
+cold_passive,EPS post 4,-23.90688,-3.662,3990.0,1770.0,EPS post 4.001,EPS post 4.003
+cold_passive,PCB AV,-24.03575,2.84527,4050.0,1230.0,PCB AV.057,PCB AV.031
+cold_passive,AV post 1,-20.42444,-3.30818,4140.0,1800.0,AV post 1.001,AV post 1.002
+cold_passive,AV post 2,-19.88867,-5.38358,3990.0,1830.0,AV post 2.001,AV post 2.002
+cold_passive,AV post 3,-20.05184,-5.37993,3990.0,1830.0,AV post 3.001,AV post 3.002
+cold_passive,AV post 4,-23.69652,-2.9952,4050.0,1770.0,AV post 4.002,AV post 4.002
+cold_passive,MPPT,-17.60474,-3.74226,4500.0,1920.0,MPPT.001,MPPT.003
+cold_passive,DC-DC,-16.10456,-4.88997,4380.0,2130.0,DC-DC.001,DC-DC.003
+cold_passive,BMS,-18.16824,-4.08011,4380.0,1860.0,BMS.001,BMS.001
+cold_passive,Power header,-17.49992,-5.66603,4260.0,2040.0,Power header.001,Power header.001
+cold_passive,OBC,-14.99235,-0.47578,4620.0,1830.0,OBC.001,OBC.003
+cold_passive,Memory,-16.18185,-1.39169,4500.0,1830.0,Memory.001,Memory.001
+cold_passive,Radio,-16.23816,3.92022,4290.0,1230.0,Radio.001,Radio.002
+cold_passive,ADCS,-14.69547,-1.70593,4320.0,1830.0,ADCS.001,ADCS.001
+cold_passive,Data header,-15.75021,-2.04708,4560.0,1860.0,Data header.001,Data header.001
+cold_passive,PCB PL,-16.36304,-1.04963,4650.0,930.0,PCB PL.050,PCB PL.031
+cold_passive,Detector,-14.08567,-0.0313,4920.0,900.0,Detector.003,Detector.003
+cold_passive,ASIC,-13.07821,-2.31859,4920.0,1950.0,ASIC.001,ASIC.002
+cold_passive,PL post 1,-15.92762,-1.99041,4680.0,1800.0,PL post 1.001,PL post 1.001
+cold_passive,PL post 2,-16.75901,-2.03554,4590.0,1800.0,PL post 2.001,PL post 2.001
+cold_passive,PL post 3,-15.64959,-3.16762,3990.0,1290.0,PL post 3.001,PL post 3.001
+cold_passive,PL post 4,-15.43707,-3.68388,3960.0,1860.0,PL post 4.001,PL post 4.001
+cold_heated,Solar -Y,-27.58864,-2.55233,4110.0,1740.0,Solar -Y.026,Solar -Y.001
+cold_heated,Solar +X,-26.9606,17.86647,3900.0,4680.0,Solar +X.027,Solar +X.021
+cold_heated,Solar +Y,-27.47925,-2.5762,4080.0,1740.0,Solar +Y.022,Solar +Y.006
+cold_heated,Solar -X,-27.83922,30.35305,4200.0,1620.0,Solar -X.028,Solar -X.028
+cold_heated,Rail 1,-23.66781,0.3508,4020.0,1740.0,Rail 1.008,Rail 1.002
+cold_heated,Rail 2,-23.34091,-4.40313,3900.0,1770.0,Rail 2.008,Rail 2.001
+cold_heated,Rail 3,-23.29432,-4.4046,3900.0,1770.0,Rail 3.008,Rail 3.001
+cold_heated,Rail 4,-23.22297,0.33071,4020.0,1740.0,Rail 4.008,Rail 4.002
+cold_heated,Deck +Z,-23.30181,-2.04273,4020.0,1740.0,Deck +Z.001,Deck +Z.001
+cold_heated,Top rim -Y,-23.393,-1.11079,3990.0,1740.0,Top rim -Y.001,Top rim -Y.001
+cold_heated,Top rim +X,-23.20447,-4.95072,3930.0,1770.0,Top rim +X.001,Top rim +X.001
+cold_heated,Top rim +Y,-23.14375,-1.12407,3930.0,1740.0,Top rim +Y.001,Top rim +Y.006
+cold_heated,Top rim -X,-23.48041,-0.64283,4020.0,1740.0,Top rim -X.006,Top rim -X.004
+cold_heated,Base -Z,-21.37104,-1.22592,3930.0,1740.0,Base -Z.001,Base -Z.001
+cold_heated,Base rim -Y,-22.24168,-0.67104,3960.0,1740.0,Base rim -Y.001,Base rim -Y.001
+cold_heated,Base rim +X,-22.15295,-4.42285,3900.0,1770.0,Base rim +X.001,Base rim +X.001
+cold_heated,Base rim +Y,-22.134,-0.68093,3930.0,1740.0,Base rim +Y.001,Base rim +Y.006
+cold_heated,Base rim -X,-22.2963,-0.21094,3960.0,1740.0,Base rim -X.006,Base rim -X.004
+cold_heated,Antenna ceramic,-23.31262,-3.00876,4020.0,1230.0,Antenna ceramic.021,Antenna ceramic.012
+cold_heated,S-band patch,-23.03457,-2.71164,4020.0,1230.0,S-band patch.007,S-band patch.003
+cold_heated,Battery A,14.49114,19.66371,1680.0,4470.0,Battery A.014,Battery A.003
+cold_heated,Battery B,14.52666,19.78043,1680.0,4470.0,Battery B.010,Battery B.003
+cold_heated,PCB EPS,-20.04221,0.32299,4050.0,1800.0,PCB EPS.050,PCB EPS.029
+cold_heated,EPS post 1,-20.03546,-0.84056,3960.0,1770.0,EPS post 1.001,EPS post 1.003
+cold_heated,EPS post 2,-19.93077,-3.03356,3930.0,1770.0,EPS post 2.001,EPS post 2.003
+cold_heated,EPS post 3,-19.98838,-3.03278,3930.0,1770.0,EPS post 3.001,EPS post 3.003
+cold_heated,EPS post 4,-20.84457,-0.70945,3960.0,1770.0,EPS post 4.001,EPS post 4.003
+cold_heated,PCB AV,-21.18309,5.68806,4050.0,1230.0,PCB AV.057,PCB AV.031
+cold_heated,AV post 1,-17.38381,-0.33459,4110.0,1800.0,AV post 1.001,AV post 1.002
+cold_heated,AV post 2,-16.91521,-2.45731,3990.0,1830.0,AV post 2.001,AV post 2.002
+cold_heated,AV post 3,-17.01663,-2.40817,3960.0,1830.0,AV post 3.001,AV post 3.002
+cold_heated,AV post 4,-20.73111,-0.1554,4050.0,1770.0,AV post 4.002,AV post 4.002
+cold_heated,MPPT,-13.97268,-0.04335,4470.0,1920.0,MPPT.001,MPPT.003
+cold_heated,DC-DC,-12.61852,-1.46999,4380.0,2130.0,DC-DC.001,DC-DC.003
+cold_heated,BMS,-13.24237,0.51814,4380.0,1920.0,BMS.001,BMS.002
+cold_heated,Power header,-13.77968,-2.05298,4260.0,2040.0,Power header.002,Power header.001
+cold_heated,OBC,-12.18875,2.37003,4590.0,1830.0,OBC.001,OBC.003
+cold_heated,Memory,-13.39124,1.43778,4470.0,1830.0,Memory.001,Memory.001
+cold_heated,Radio,-13.49983,6.75812,4260.0,1230.0,Radio.001,Radio.002
+cold_heated,ADCS,-11.91925,1.1292,4320.0,1800.0,ADCS.001,ADCS.001
+cold_heated,Data header,-12.95627,0.79408,4560.0,1860.0,Data header.002,Data header.001
+cold_heated,PCB PL,-13.57822,1.79402,4650.0,930.0,PCB PL.050,PCB PL.031
+cold_heated,Detector,-11.31906,2.81442,4920.0,900.0,Detector.003,Detector.003
+cold_heated,ASIC,-10.29554,0.45531,4920.0,1920.0,ASIC.001,ASIC.002
+cold_heated,PL post 1,-13.09991,0.85558,4680.0,1800.0,PL post 1.001,PL post 1.001
+cold_heated,PL post 2,-13.96898,0.75815,4590.0,1770.0,PL post 2.001,PL post 2.001
+cold_heated,PL post 3,-12.89619,-0.29477,3960.0,1290.0,PL post 3.001,PL post 3.001
+cold_heated,PL post 4,-12.66125,-0.8434,3960.0,1860.0,PL post 4.001,PL post 4.001
+hot_passive,Solar -Y,1.72723,10.20243,3450.0,1620.0,Solar -Y.021,Solar -Y.043
+hot_passive,Solar +X,4.21997,15.09856,3000.0,1500.0,Solar +X.020,Solar +X.048
+hot_passive,Solar +Y,25.89014,48.52667,3690.0,1530.0,Solar +Y.006,Solar +Y.027
+hot_passive,Solar -X,3.77736,15.35791,3840.0,1770.0,Solar -X.024,Solar -X.043
+hot_passive,Rail 1,10.91296,13.23911,3660.0,1440.0,Rail 1.006,Rail 1.009
+hot_passive,Rail 2,11.25085,12.78688,3150.0,1410.0,Rail 2.008,Rail 2.009
+hot_passive,Rail 3,16.52162,18.55028,3810.0,1860.0,Rail 3.001,Rail 3.005
+hot_passive,Rail 4,16.42489,18.67874,3840.0,1800.0,Rail 4.001,Rail 4.006
+hot_passive,Deck +Z,12.43284,16.36332,3570.0,1320.0,Deck +Z.001,Deck +Z.057
+hot_passive,Top rim -Y,11.58899,13.16887,3570.0,1440.0,Top rim -Y.001,Top rim -Y.001
+hot_passive,Top rim +X,12.26817,17.10917,3300.0,1410.0,Top rim +X.001,Top rim +X.006
+hot_passive,Top rim +Y,16.46501,17.68121,3720.0,1860.0,Top rim +Y.006,Top rim +Y.006
+hot_passive,Top rim -X,12.00363,17.25573,3600.0,1830.0,Top rim -X.006,Top rim -X.001
+hot_passive,Base -Z,12.56613,16.14459,3870.0,1920.0,Base -Z.055,Base -Z.001
+hot_passive,Base rim -Y,11.69824,13.11678,3780.0,1770.0,Base rim -Y.001,Base rim -Y.001
+hot_passive,Base rim +X,12.40031,17.02152,3390.0,1890.0,Base rim +X.001,Base rim +X.006
+hot_passive,Base rim +Y,16.44199,17.57349,3870.0,1890.0,Base rim +Y.006,Base rim +Y.006
+hot_passive,Base rim -X,12.09942,17.15212,3780.0,1890.0,Base rim -X.006,Base rim -X.001
+hot_passive,Antenna ceramic,12.87337,14.91184,3570.0,1230.0,Antenna ceramic.001,Antenna ceramic.014
+hot_passive,S-band patch,13.32203,15.28907,3570.0,1230.0,S-band patch.001,S-band patch.003
+hot_passive,Battery A,19.07511,19.18101,930.0,2940.0,Battery A.001,Battery A.015
+hot_passive,Battery B,19.11088,19.21538,1020.0,2940.0,Battery B.003,Battery B.013
+hot_passive,PCB EPS,14.07311,19.73979,3810.0,1980.0,PCB EPS.001,PCB EPS.053
+hot_passive,EPS post 1,13.08084,14.88018,3840.0,1770.0,EPS post 1.001,EPS post 1.003
+hot_passive,EPS post 2,13.27648,15.05076,3780.0,1380.0,EPS post 2.001,EPS post 2.003
+hot_passive,EPS post 3,15.69972,17.41835,3840.0,1620.0,EPS post 3.001,EPS post 3.003
+hot_passive,EPS post 4,15.62396,17.2861,3870.0,1920.0,EPS post 4.001,EPS post 4.003
+hot_passive,PCB AV,14.77355,28.02285,3780.0,1230.0,PCB AV.001,PCB AV.031
+hot_passive,AV post 1,14.35114,16.02654,3780.0,1620.0,AV post 1.001,AV post 1.002
+hot_passive,AV post 2,14.55723,16.98881,3780.0,1320.0,AV post 2.001,AV post 2.002
+hot_passive,AV post 3,17.1685,18.95174,3780.0,1470.0,AV post 3.001,AV post 3.002
+hot_passive,AV post 4,17.01969,18.38324,3810.0,1800.0,AV post 4.001,AV post 4.002
+hot_passive,MPPT,16.8297,18.48131,4170.0,2160.0,MPPT.001,MPPT.004
+hot_passive,DC-DC,17.39877,18.32153,4230.0,2130.0,DC-DC.002,DC-DC.003
+hot_passive,BMS,18.26037,19.44188,4140.0,2100.0,BMS.001,BMS.002
+hot_passive,Power header,17.94193,18.88845,4140.0,2070.0,Power header.002,Power header.001
+hot_passive,OBC,18.67102,23.01851,3810.0,1350.0,OBC.001,OBC.004
+hot_passive,Memory,19.28638,22.54769,3780.0,1470.0,Memory.001,Memory.002
+hot_passive,Radio,17.56059,28.98132,3870.0,1200.0,Radio.001,Radio.004
+hot_passive,ADCS,19.78057,24.13565,3840.0,1350.0,ADCS.002,ADCS.001
+hot_passive,Data header,17.41918,20.95245,3870.0,1410.0,Data header.002,Data header.001
+hot_passive,PCB PL,16.70288,26.36929,3690.0,4260.0,PCB PL.007,PCB PL.032
+hot_passive,Detector,18.17724,27.6041,3660.0,4260.0,Detector.001,Detector.004
+hot_passive,ASIC,18.55875,23.89567,3690.0,4320.0,ASIC.001,ASIC.002
+hot_passive,PL post 1,16.92217,19.41452,3720.0,1470.0,PL post 1.001,PL post 1.001
+hot_passive,PL post 2,18.53779,20.72865,3720.0,1500.0,PL post 2.001,PL post 2.001
+hot_passive,PL post 3,16.51879,21.11772,3720.0,1260.0,PL post 3.001,PL post 3.001
+hot_passive,PL post 4,18.46021,21.47331,3720.0,1350.0,PL post 4.001,PL post 4.001
+refined,Solar -Y,-27.53818,-2.33892,4080.0,1755.0,Solar -Y.031,Solar -Y.001
+refined,Solar +X,-26.93179,19.55089,3900.0,4665.0,Solar +X.032,Solar +X.032
+refined,Solar +Y,-27.4553,-2.34603,4080.0,1755.0,Solar +Y.033,Solar +Y.007
+refined,Solar -X,-27.82019,31.84026,4215.0,1605.0,Solar -X.032,Solar -X.032
+refined,Rail 1,-23.38531,0.43659,4020.0,1755.0,Rail 1.009,Rail 1.002
+refined,Rail 2,-23.09788,-4.20704,3900.0,1770.0,Rail 2.009,Rail 2.001
+refined,Rail 3,-23.05219,-4.21085,3915.0,1770.0,Rail 3.009,Rail 3.001
+refined,Rail 4,-22.93852,0.43685,4020.0,1755.0,Rail 4.009,Rail 4.002
+refined,Deck +Z,-23.03435,-1.86401,4005.0,1755.0,Deck +Z.001,Deck +Z.001
+refined,Top rim -Y,-23.12727,-0.93332,3990.0,1755.0,Top rim -Y.001,Top rim -Y.001
+refined,Top rim +X,-22.97194,-4.76259,3915.0,1785.0,Top rim +X.001,Top rim +X.001
+refined,Top rim +Y,-22.90654,-0.93606,3915.0,1755.0,Top rim +Y.001,Top rim +Y.007
+refined,Top rim -X,-23.21246,-0.46257,4020.0,1755.0,Top rim -X.007,Top rim -X.004
+refined,Base -Z,-21.20167,-1.01906,3915.0,1755.0,Base -Z.001,Base -Z.001
+refined,Base rim -Y,-22.02176,-0.48058,3945.0,1755.0,Base rim -Y.001,Base rim -Y.001
+refined,Base rim +X,-21.98691,-4.23207,3915.0,1770.0,Base rim +X.001,Base rim +X.001
+refined,Base rim +Y,-21.97535,-0.47932,3915.0,1755.0,Base rim +Y.001,Base rim +Y.007
+refined,Base rim -X,-22.0762,-0.01751,3960.0,1755.0,Base rim -X.007,Base rim -X.004
+refined,Antenna ceramic,-23.03682,-2.78107,4020.0,1245.0,Antenna ceramic.021,Antenna ceramic.012
+refined,S-band patch,-22.75461,-2.47774,4020.0,1215.0,S-band patch.007,S-band patch.003
+refined,Battery A,14.79826,19.97615,1695.0,4455.0,Battery A.014,Battery A.003
+refined,Battery B,14.82352,20.08114,1695.0,4455.0,Battery B.010,Battery B.003
+refined,PCB EPS,-19.92416,0.68491,4035.0,1800.0,PCB EPS.064,PCB EPS.037
+refined,EPS post 1,-19.8847,-0.59791,3945.0,1770.0,EPS post 1.001,EPS post 1.004
+refined,EPS post 2,-19.88955,-2.86799,3915.0,1785.0,EPS post 2.001,EPS post 2.004
+refined,EPS post 3,-19.9353,-2.86628,3915.0,1785.0,EPS post 3.001,EPS post 3.004
+refined,EPS post 4,-20.70239,-0.5272,3945.0,1770.0,EPS post 4.001,EPS post 4.004
+refined,PCB AV,-20.99108,5.98778,4050.0,1230.0,PCB AV.064,PCB AV.034
+refined,AV post 1,-17.15151,-0.01726,4095.0,1800.0,AV post 1.001,AV post 1.003
+refined,AV post 2,-17.03605,-2.32892,3960.0,1815.0,AV post 2.001,AV post 2.003
+refined,AV post 3,-17.1137,-2.28461,3960.0,1830.0,AV post 3.001,AV post 3.003
+refined,AV post 4,-20.59713,0.00644,4050.0,1770.0,AV post 4.003,AV post 4.003
+refined,MPPT,-13.13191,0.27553,4485.0,1920.0,MPPT.001,MPPT.003
+refined,DC-DC,-11.7823,-1.23001,4365.0,2145.0,DC-DC.001,DC-DC.003
+refined,BMS,-12.34125,0.81436,4395.0,1860.0,BMS.001,BMS.001
+refined,Power header,-12.90893,-1.81704,4260.0,2055.0,Power header.002,Power header.001
+refined,OBC,-11.74391,2.76478,4605.0,1815.0,OBC.001,OBC.003
+refined,Memory,-12.96712,1.82047,4455.0,1815.0,Memory.001,Memory.001
+refined,Radio,-13.00741,7.12872,4260.0,1215.0,Radio.001,Radio.002
+refined,ADCS,-11.38739,1.51173,4305.0,1620.0,ADCS.001,ADCS.001
+refined,Data header,-12.47797,1.17902,4545.0,1860.0,Data header.003,Data header.001
+refined,PCB PL,-13.07844,2.22335,4650.0,915.0,PCB PL.050,PCB PL.031
+refined,Detector,-10.80236,3.30187,4920.0,915.0,Detector.003,Detector.003
+refined,ASIC,-9.7457,0.92902,4935.0,1935.0,ASIC.001,ASIC.002
+refined,PL post 1,-12.66547,1.26466,4680.0,1800.0,PL post 1.001,PL post 1.001
+refined,PL post 2,-13.58305,1.13303,4590.0,1785.0,PL post 2.001,PL post 2.001
+refined,PL post 3,-12.13541,0.57104,3975.0,1290.0,PL post 3.001,PL post 3.001
+refined,PL post 4,-11.85708,-0.2495,3960.0,1860.0,PL post 4.001,PL post 4.002

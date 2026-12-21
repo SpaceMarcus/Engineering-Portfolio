@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ruff_cache/
+solis/runs/
+solis/regenerated/
+solis/cad/.render/
+solis/cad/render-mesh.json
+solis/cad/SOLIS-1.step
+solis/cad/full.png
+solis/cad/cut.png

@@ -1,0 +1,4782 @@
+{
+  "name": "SOLIS-1",
+  "parts": [
+    {
+      "id": "Solar -Y",
+      "shape": "Plate",
+      "group": "Solar panels",
+      "center": [
+        0.0,
+        -0.042,
+        0.0
+      ],
+      "size": [
+        0.084,
+        0.1,
+        0.0
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Solar laminate",
+      "coating": "Solar",
+      "mass": 0.048,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 193.14999999999998,
+      "high": 383.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {
+        "F1-": "Black"
+      },
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Solar +X",
+      "shape": "Plate",
+      "group": "Solar panels",
+      "center": [
+        0.042,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.084,
+        0.1,
+        0.0
+      ],
+      "rotation": [
+        90,
+        0,
+        90
+      ],
+      "mesh": 0.0,
+      "material": "Solar laminate",
+      "coating": "Solar",
+      "mass": 0.048,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 193.14999999999998,
+      "high": 383.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {
+        "F1-": "Black"
+      },
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Solar +Y",
+      "shape": "Plate",
+      "group": "Solar panels",
+      "center": [
+        0.0,
+        0.042,
+        0.0
+      ],
+      "size": [
+        0.084,
+        0.1,
+        0.0
+      ],
+      "rotation": [
+        90,
+        0,
+        180
+      ],
+      "mesh": 0.0,
+      "material": "Solar laminate",
+      "coating": "Solar",
+      "mass": 0.048,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 193.14999999999998,
+      "high": 383.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {
+        "F1-": "Black"
+      },
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Solar -X",
+      "shape": "Plate",
+      "group": "Solar panels",
+      "center": [
+        -0.042,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.084,
+        0.1,
+        0.0
+      ],
+      "rotation": [
+        90,
+        0,
+        -90
+      ],
+      "mesh": 0.0,
+      "material": "Solar laminate",
+      "coating": "Solar",
+      "mass": 0.048,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 193.14999999999998,
+      "high": 383.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {
+        "F1-": "Black"
+      },
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Rail 1",
+      "shape": "Box",
+      "group": "Frame",
+      "center": [
+        -0.046,
+        -0.046,
+        0.0
+      ],
+      "size": [
+        0.008,
+        0.008,
+        0.1135
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Anodised trim",
+      "mass": 0.019600000000000003,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Rail 2",
+      "shape": "Box",
+      "group": "Frame",
+      "center": [
+        0.046,
+        -0.046,
+        0.0
+      ],
+      "size": [
+        0.008,
+        0.008,
+        0.1135
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Anodised trim",
+      "mass": 0.019600000000000003,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Rail 3",
+      "shape": "Box",
+      "group": "Frame",
+      "center": [
+        0.046,
+        0.046,
+        0.0
+      ],
+      "size": [
+        0.008,
+        0.008,
+        0.1135
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Anodised trim",
+      "mass": 0.019600000000000003,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Rail 4",
+      "shape": "Box",
+      "group": "Frame",
+      "center": [
+        -0.046,
+        0.046,
+        0.0
+      ],
+      "size": [
+        0.008,
+        0.008,
+        0.1135
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Anodised trim",
+      "mass": 0.019600000000000003,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Deck +Z",
+      "shape": "Plate",
+      "group": "Top deck",
+      "center": [
+        0.0,
+        0.0,
+        0.05
+      ],
+      "size": [
+        0.084,
+        0.084,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Anodised trim",
+      "mass": 0.048,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {
+        "F1-": "Black"
+      },
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Top rim -Y",
+      "shape": "Box",
+      "group": "Top deck",
+      "center": [
+        0.0,
+        -0.046,
+        0.047
+      ],
+      "size": [
+        0.083,
+        0.006,
+        0.005
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Anodised trim",
+      "mass": 0.0067,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Top rim +X",
+      "shape": "Box",
+      "group": "Top deck",
+      "center": [
+        0.046,
+        0.0,
+        0.047
+      ],
+      "size": [
+        0.083,
+        0.006,
+        0.005
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Anodised trim",
+      "mass": 0.0067,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Top rim +Y",
+      "shape": "Box",
+      "group": "Top deck",
+      "center": [
+        0.0,
+        0.046,
+        0.047
+      ],
+      "size": [
+        0.083,
+        0.006,
+        0.005
+      ],
+      "rotation": [
+        0,
+        0,
+        180
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Anodised trim",
+      "mass": 0.0067,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Top rim -X",
+      "shape": "Box",
+      "group": "Top deck",
+      "center": [
+        -0.046,
+        0.0,
+        0.047
+      ],
+      "size": [
+        0.083,
+        0.006,
+        0.005
+      ],
+      "rotation": [
+        0,
+        0,
+        270
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Anodised trim",
+      "mass": 0.0067,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Base -Z",
+      "shape": "Plate",
+      "group": "Baseplate",
+      "center": [
+        0.0,
+        0.0,
+        -0.05
+      ],
+      "size": [
+        0.084,
+        0.084,
+        0.0
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "White",
+      "mass": 0.048,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {
+        "F1-": "Black"
+      },
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Base rim -Y",
+      "shape": "Box",
+      "group": "Baseplate",
+      "center": [
+        0.0,
+        -0.046,
+        -0.047
+      ],
+      "size": [
+        0.083,
+        0.006,
+        0.005
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Anodised trim",
+      "mass": 0.0067,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Base rim +X",
+      "shape": "Box",
+      "group": "Baseplate",
+      "center": [
+        0.046,
+        0.0,
+        -0.047
+      ],
+      "size": [
+        0.083,
+        0.006,
+        0.005
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Anodised trim",
+      "mass": 0.0067,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Base rim +Y",
+      "shape": "Box",
+      "group": "Baseplate",
+      "center": [
+        0.0,
+        0.046,
+        -0.047
+      ],
+      "size": [
+        0.083,
+        0.006,
+        0.005
+      ],
+      "rotation": [
+        0,
+        0,
+        180
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Anodised trim",
+      "mass": 0.0067,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Base rim -X",
+      "shape": "Box",
+      "group": "Baseplate",
+      "center": [
+        -0.046,
+        0.0,
+        -0.047
+      ],
+      "size": [
+        0.083,
+        0.006,
+        0.005
+      ],
+      "rotation": [
+        0,
+        0,
+        270
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Anodised trim",
+      "mass": 0.0067,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Antenna ceramic",
+      "shape": "Box",
+      "group": "Top deck",
+      "center": [
+        0.0,
+        0.0,
+        0.052
+      ],
+      "size": [
+        0.046,
+        0.046,
+        0.003
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Ceramic",
+      "coating": "OSR",
+      "mass": 0.021,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "S-band patch",
+      "shape": "Box",
+      "group": "Top deck",
+      "center": [
+        0.0,
+        0.0,
+        0.054
+      ],
+      "size": [
+        0.036,
+        0.036,
+        0.0005
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Copper",
+      "coating": "Foil",
+      "mass": 0.005,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Battery A",
+      "shape": "Box",
+      "group": "Battery",
+      "center": [
+        -0.0155,
+        0.0,
+        -0.0365
+      ],
+      "size": [
+        0.029,
+        0.06,
+        0.023
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Battery",
+      "coating": "Foil",
+      "mass": 0.104,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.03,
+      "profile": [],
+      "low": 273.15,
+      "high": 318.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Battery B",
+      "shape": "Box",
+      "group": "Battery",
+      "center": [
+        0.0155,
+        0.0,
+        -0.0365
+      ],
+      "size": [
+        0.029,
+        0.06,
+        0.023
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Battery",
+      "coating": "Foil",
+      "mass": 0.104,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.03,
+      "profile": [],
+      "low": 273.15,
+      "high": 318.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "PCB EPS",
+      "shape": "Box",
+      "group": "Power",
+      "center": [
+        0.0,
+        0.0,
+        -0.012
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.0016
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "PCB laminate",
+      "coating": "Black",
+      "mass": 0.038,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 243.15,
+      "high": 348.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "EPS post 1",
+      "shape": "Box",
+      "group": "Standoffs",
+      "center": [
+        -0.035,
+        -0.035,
+        -0.03135
+      ],
+      "size": [
+        0.005,
+        0.005,
+        0.0363
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Foil",
+      "mass": 0.0022,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "EPS post 2",
+      "shape": "Box",
+      "group": "Standoffs",
+      "center": [
+        0.035,
+        -0.035,
+        -0.03135
+      ],
+      "size": [
+        0.005,
+        0.005,
+        0.0363
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Foil",
+      "mass": 0.0022,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "EPS post 3",
+      "shape": "Box",
+      "group": "Standoffs",
+      "center": [
+        0.035,
+        0.035,
+        -0.03135
+      ],
+      "size": [
+        0.005,
+        0.005,
+        0.0363
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Foil",
+      "mass": 0.0022,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "EPS post 4",
+      "shape": "Box",
+      "group": "Standoffs",
+      "center": [
+        -0.035,
+        0.035,
+        -0.03135
+      ],
+      "size": [
+        0.005,
+        0.005,
+        0.0363
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Foil",
+      "mass": 0.0022,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "PCB AV",
+      "shape": "Box",
+      "group": "Avionics",
+      "center": [
+        0.0,
+        0.0,
+        0.018
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.0016
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "PCB laminate",
+      "coating": "Black",
+      "mass": 0.038,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 253.15,
+      "high": 343.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "AV post 1",
+      "shape": "Box",
+      "group": "Standoffs",
+      "center": [
+        -0.035,
+        -0.035,
+        0.003
+      ],
+      "size": [
+        0.005,
+        0.005,
+        0.027600000000000003
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Foil",
+      "mass": 0.0022,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "AV post 2",
+      "shape": "Box",
+      "group": "Standoffs",
+      "center": [
+        0.035,
+        -0.035,
+        0.003
+      ],
+      "size": [
+        0.005,
+        0.005,
+        0.027600000000000003
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Foil",
+      "mass": 0.0022,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "AV post 3",
+      "shape": "Box",
+      "group": "Standoffs",
+      "center": [
+        0.035,
+        0.035,
+        0.003
+      ],
+      "size": [
+        0.005,
+        0.005,
+        0.027600000000000003
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Foil",
+      "mass": 0.0022,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "AV post 4",
+      "shape": "Box",
+      "group": "Standoffs",
+      "center": [
+        -0.035,
+        0.035,
+        0.003
+      ],
+      "size": [
+        0.005,
+        0.005,
+        0.027600000000000003
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Foil",
+      "mass": 0.0022,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "MPPT",
+      "shape": "Box",
+      "group": "Power",
+      "center": [
+        -0.015,
+        -0.01,
+        -0.006900000000000001
+      ],
+      "size": [
+        0.022,
+        0.024,
+        0.008
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Electronics",
+      "coating": "Black",
+      "mass": 0.015,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.06,
+      "profile": [],
+      "low": 243.15,
+      "high": 348.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "DC-DC",
+      "shape": "Box",
+      "group": "Power",
+      "center": [
+        0.016,
+        -0.01,
+        -0.005900000000000001
+      ],
+      "size": [
+        0.02,
+        0.024,
+        0.01
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "White",
+      "mass": 0.018,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.08,
+      "profile": [],
+      "low": 243.15,
+      "high": 348.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "BMS",
+      "shape": "Box",
+      "group": "Power",
+      "center": [
+        -0.015,
+        0.017,
+        -0.0089
+      ],
+      "size": [
+        0.022,
+        0.012,
+        0.004
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Electronics",
+      "coating": "Black",
+      "mass": 0.006,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.025,
+      "profile": [],
+      "low": 243.15,
+      "high": 348.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Power header",
+      "shape": "Box",
+      "group": "Power",
+      "center": [
+        0.016,
+        0.017,
+        -0.0074
+      ],
+      "size": [
+        0.02,
+        0.012,
+        0.007
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Foil",
+      "mass": 0.005,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0,
+      "profile": [],
+      "low": 243.15,
+      "high": 348.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "OBC",
+      "shape": "Box",
+      "group": "Avionics",
+      "center": [
+        -0.013,
+        -0.009,
+        0.0211
+      ],
+      "size": [
+        0.022,
+        0.022,
+        0.004
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Electronics",
+      "coating": "Black",
+      "mass": 0.012,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.125,
+      "profile": [],
+      "low": 253.15,
+      "high": 343.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Memory",
+      "shape": "Box",
+      "group": "Avionics",
+      "center": [
+        -0.013,
+        0.014,
+        0.0206
+      ],
+      "size": [
+        0.022,
+        0.01,
+        0.003
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Electronics",
+      "coating": "Black",
+      "mass": 0.005,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.016,
+      "profile": [],
+      "low": 253.15,
+      "high": 343.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Radio",
+      "shape": "Box",
+      "group": "Avionics",
+      "center": [
+        0.016,
+        -0.009,
+        0.022600000000000002
+      ],
+      "size": [
+        0.022,
+        0.022,
+        0.007
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "White",
+      "mass": 0.018,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.045,
+      "profile": [],
+      "low": 253.15,
+      "high": 343.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "ADCS",
+      "shape": "Box",
+      "group": "Avionics",
+      "center": [
+        0.016,
+        0.014,
+        0.0216
+      ],
+      "size": [
+        0.022,
+        0.01,
+        0.005
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Electronics",
+      "coating": "Black",
+      "mass": 0.009,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.08,
+      "profile": [],
+      "low": 253.15,
+      "high": 343.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Data header",
+      "shape": "Box",
+      "group": "Avionics",
+      "center": [
+        0.0,
+        -0.028,
+        0.0221
+      ],
+      "size": [
+        0.026,
+        0.005,
+        0.006
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Foil",
+      "mass": 0.004,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0,
+      "profile": [],
+      "low": 253.15,
+      "high": 343.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "PCB PL",
+      "shape": "Box",
+      "group": "Payload",
+      "center": [
+        0.0,
+        0.0,
+        0.034
+      ],
+      "size": [
+        0.06,
+        0.054,
+        0.0016
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mesh": 0.0,
+      "material": "PCB laminate",
+      "coating": "Black",
+      "mass": 0.017,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.012,
+      "profile": [],
+      "low": 258.15,
+      "high": 348.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "Detector",
+      "shape": "Box",
+      "group": "Payload",
+      "center": [
+        0.0,
+        0.0,
+        0.0371
+      ],
+      "size": [
+        0.022,
+        0.022,
+        0.004
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mesh": 0.0,
+      "material": "Electronics",
+      "coating": "Black",
+      "mass": 0.007,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.028,
+      "profile": [],
+      "low": 258.15,
+      "high": 348.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "ASIC",
+      "shape": "Box",
+      "group": "Payload",
+      "center": [
+        0.018,
+        0.0,
+        0.0366
+      ],
+      "size": [
+        0.01,
+        0.018,
+        0.003
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mesh": 0.0,
+      "material": "Electronics",
+      "coating": "Black",
+      "mass": 0.003,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0.035,
+      "profile": [],
+      "low": 258.15,
+      "high": 348.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "PL post 1",
+      "shape": "Box",
+      "group": "Standoffs",
+      "center": [
+        -0.027,
+        -0.024,
+        0.026
+      ],
+      "size": [
+        0.004,
+        0.004,
+        0.0136
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Foil",
+      "mass": 0.0006,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "PL post 2",
+      "shape": "Box",
+      "group": "Standoffs",
+      "center": [
+        -0.027,
+        0.024,
+        0.026
+      ],
+      "size": [
+        0.004,
+        0.004,
+        0.0136
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Foil",
+      "mass": 0.0006,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "PL post 3",
+      "shape": "Box",
+      "group": "Standoffs",
+      "center": [
+        0.027,
+        -0.024,
+        0.026
+      ],
+      "size": [
+        0.004,
+        0.004,
+        0.0136
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Foil",
+      "mass": 0.0006,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    },
+    {
+      "id": "PL post 4",
+      "shape": "Box",
+      "group": "Standoffs",
+      "center": [
+        0.027,
+        0.024,
+        0.026
+      ],
+      "size": [
+        0.004,
+        0.004,
+        0.0136
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mesh": 0.0,
+      "material": "Aluminium",
+      "coating": "Foil",
+      "mass": 0.0006,
+      "initial": 293.15,
+      "fixed": false,
+      "power": 0,
+      "profile": [],
+      "low": 218.14999999999998,
+      "high": 373.15,
+      "step_b64": "",
+      "step_scale": 0.001,
+      "heal": false,
+      "face_coatings": {},
+      "face_mesh": {},
+      "representation": "Shell",
+      "previous": "Original",
+      "cad": {},
+      "excluded_faces": [],
+      "sheet_side": "Both",
+      "radiative": true,
+      "conductive": true
+    }
+  ],
+  "links": [
+    {
+      "a": "Solar -X",
+      "b": "Rail 1",
+      "g": 0.12,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.039,
+          -0.041
+        ],
+        [
+          -0.041,
+          0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Solar -Y",
+      "b": "Rail 1",
+      "g": 0.12,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.039,
+          -0.041
+        ],
+        [
+          -0.041,
+          0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Solar -X",
+      "b": "Rail 1",
+      "g": 0.12,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.039,
+          0.041
+        ],
+        [
+          0.041,
+          0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Solar -Y",
+      "b": "Rail 1",
+      "g": 0.12,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.039,
+          0.041
+        ],
+        [
+          0.041,
+          0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Solar +X",
+      "b": "Rail 2",
+      "g": 0.12,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.039,
+          -0.041
+        ],
+        [
+          -0.041,
+          -0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Solar -Y",
+      "b": "Rail 2",
+      "g": 0.12,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.039,
+          -0.041
+        ],
+        [
+          -0.041,
+          -0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Solar +X",
+      "b": "Rail 2",
+      "g": 0.12,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.039,
+          0.041
+        ],
+        [
+          0.041,
+          -0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Solar -Y",
+      "b": "Rail 2",
+      "g": 0.12,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.039,
+          0.041
+        ],
+        [
+          0.041,
+          -0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Solar +X",
+      "b": "Rail 3",
+      "g": 0.12,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.039,
+          -0.041
+        ],
+        [
+          -0.041,
+          -0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Solar +Y",
+      "b": "Rail 3",
+      "g": 0.12,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.039,
+          -0.041
+        ],
+        [
+          -0.041,
+          -0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Solar +X",
+      "b": "Rail 3",
+      "g": 0.12,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.039,
+          0.041
+        ],
+        [
+          0.041,
+          -0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Solar +Y",
+      "b": "Rail 3",
+      "g": 0.12,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.039,
+          0.041
+        ],
+        [
+          0.041,
+          -0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Solar -X",
+      "b": "Rail 4",
+      "g": 0.12,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.039,
+          -0.041
+        ],
+        [
+          -0.041,
+          0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Solar +Y",
+      "b": "Rail 4",
+      "g": 0.12,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.039,
+          -0.041
+        ],
+        [
+          -0.041,
+          0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Solar -X",
+      "b": "Rail 4",
+      "g": 0.12,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.039,
+          0.041
+        ],
+        [
+          0.041,
+          0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Solar +Y",
+      "b": "Rail 4",
+      "g": 0.12,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.039,
+          0.041
+        ],
+        [
+          0.041,
+          0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Deck +Z",
+      "b": "Rail 1",
+      "g": 0.35,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.039,
+          -0.039
+        ],
+        [
+          0.05,
+          0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Deck +Z",
+      "b": "Rail 2",
+      "g": 0.35,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.039,
+          -0.039
+        ],
+        [
+          0.05,
+          -0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Deck +Z",
+      "b": "Rail 3",
+      "g": 0.35,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.039,
+          0.039
+        ],
+        [
+          0.05,
+          -0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Deck +Z",
+      "b": "Rail 4",
+      "g": 0.35,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.039,
+          0.039
+        ],
+        [
+          0.05,
+          0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Top rim -Y",
+      "b": "Rail 1",
+      "g": 0.65,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.0414,
+          0.002
+        ],
+        [
+          0.047,
+          0.002
+        ]
+      ],
+      "kind": "Weld",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Top rim -Y",
+      "b": "Rail 2",
+      "g": 0.65,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.0414,
+          0.002
+        ],
+        [
+          0.047,
+          -0.002
+        ]
+      ],
+      "kind": "Weld",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Top rim +X",
+      "b": "Rail 2",
+      "g": 0.65,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.0414,
+          0.002
+        ],
+        [
+          0.047,
+          -0.002
+        ]
+      ],
+      "kind": "Weld",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Top rim +X",
+      "b": "Rail 3",
+      "g": 0.65,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.0414,
+          0.002
+        ],
+        [
+          0.047,
+          -0.002
+        ]
+      ],
+      "kind": "Weld",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Top rim +Y",
+      "b": "Rail 3",
+      "g": 0.65,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.0414,
+          0.002
+        ],
+        [
+          0.047,
+          -0.002
+        ]
+      ],
+      "kind": "Weld",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Top rim +Y",
+      "b": "Rail 4",
+      "g": 0.65,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.0414,
+          0.002
+        ],
+        [
+          0.047,
+          0.002
+        ]
+      ],
+      "kind": "Weld",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Top rim -X",
+      "b": "Rail 4",
+      "g": 0.65,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.0414,
+          0.002
+        ],
+        [
+          0.047,
+          0.002
+        ]
+      ],
+      "kind": "Weld",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Top rim -X",
+      "b": "Rail 1",
+      "g": 0.65,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.0414,
+          0.002
+        ],
+        [
+          0.047,
+          0.002
+        ]
+      ],
+      "kind": "Weld",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Base -Z",
+      "b": "Rail 1",
+      "g": 0.35,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.039,
+          0.039
+        ],
+        [
+          -0.05,
+          0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Base -Z",
+      "b": "Rail 2",
+      "g": 0.35,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.039,
+          0.039
+        ],
+        [
+          -0.05,
+          -0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Base -Z",
+      "b": "Rail 3",
+      "g": 0.35,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.039,
+          -0.039
+        ],
+        [
+          -0.05,
+          -0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Base -Z",
+      "b": "Rail 4",
+      "g": 0.35,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.039,
+          -0.039
+        ],
+        [
+          -0.05,
+          0.0039
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Base rim -Y",
+      "b": "Rail 1",
+      "g": 0.65,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.0414,
+          0.002
+        ],
+        [
+          -0.047,
+          0.002
+        ]
+      ],
+      "kind": "Weld",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Base rim -Y",
+      "b": "Rail 2",
+      "g": 0.65,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.0414,
+          0.002
+        ],
+        [
+          -0.047,
+          -0.002
+        ]
+      ],
+      "kind": "Weld",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Base rim +X",
+      "b": "Rail 2",
+      "g": 0.65,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.0414,
+          0.002
+        ],
+        [
+          -0.047,
+          -0.002
+        ]
+      ],
+      "kind": "Weld",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Base rim +X",
+      "b": "Rail 3",
+      "g": 0.65,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.0414,
+          0.002
+        ],
+        [
+          -0.047,
+          -0.002
+        ]
+      ],
+      "kind": "Weld",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Base rim +Y",
+      "b": "Rail 3",
+      "g": 0.65,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.0414,
+          0.002
+        ],
+        [
+          -0.047,
+          -0.002
+        ]
+      ],
+      "kind": "Weld",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Base rim +Y",
+      "b": "Rail 4",
+      "g": 0.65,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.0414,
+          0.002
+        ],
+        [
+          -0.047,
+          0.002
+        ]
+      ],
+      "kind": "Weld",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Base rim -X",
+      "b": "Rail 4",
+      "g": 0.65,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.0414,
+          0.002
+        ],
+        [
+          -0.047,
+          0.002
+        ]
+      ],
+      "kind": "Weld",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Base rim -X",
+      "b": "Rail 1",
+      "g": 0.65,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.0414,
+          0.002
+        ],
+        [
+          -0.047,
+          0.002
+        ]
+      ],
+      "kind": "Weld",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Antenna ceramic",
+      "b": "Deck +Z",
+      "g": 0.8,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [],
+      "kind": "",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "S-band patch",
+      "b": "Antenna ceramic",
+      "g": 1.2,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [],
+      "kind": "",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Battery A",
+      "b": "Base -Z",
+      "g": 0.005,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [],
+      "kind": "",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Battery B",
+      "b": "Base -Z",
+      "g": 0.005,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [],
+      "kind": "",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "PCB EPS",
+      "b": "EPS post 1",
+      "g": 0.16,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.035,
+          -0.035
+        ],
+        [
+          0.01805,
+          0.0
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "EPS post 1",
+      "replace_gl": false
+    },
+    {
+      "a": "EPS post 1",
+      "b": "Base -Z",
+      "g": 0.16,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.01805,
+          0.0
+        ],
+        [
+          -0.035,
+          0.035
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "EPS post 1",
+      "replace_gl": false
+    },
+    {
+      "a": "PCB EPS",
+      "b": "EPS post 2",
+      "g": 0.16,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.035,
+          -0.035
+        ],
+        [
+          0.01805,
+          0.0
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "EPS post 2",
+      "replace_gl": false
+    },
+    {
+      "a": "EPS post 2",
+      "b": "Base -Z",
+      "g": 0.16,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.01805,
+          0.0
+        ],
+        [
+          0.035,
+          0.035
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "EPS post 2",
+      "replace_gl": false
+    },
+    {
+      "a": "PCB EPS",
+      "b": "EPS post 3",
+      "g": 0.16,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.035,
+          0.035
+        ],
+        [
+          0.01805,
+          0.0
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "EPS post 3",
+      "replace_gl": false
+    },
+    {
+      "a": "EPS post 3",
+      "b": "Base -Z",
+      "g": 0.16,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.01805,
+          0.0
+        ],
+        [
+          0.035,
+          -0.035
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "EPS post 3",
+      "replace_gl": false
+    },
+    {
+      "a": "PCB EPS",
+      "b": "EPS post 4",
+      "g": 0.16,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.035,
+          0.035
+        ],
+        [
+          0.01805,
+          0.0
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "EPS post 4",
+      "replace_gl": false
+    },
+    {
+      "a": "EPS post 4",
+      "b": "Base -Z",
+      "g": 0.16,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.01805,
+          0.0
+        ],
+        [
+          -0.035,
+          -0.035
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "EPS post 4",
+      "replace_gl": false
+    },
+    {
+      "a": "PCB AV",
+      "b": "AV post 1",
+      "g": 0.16,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.035,
+          -0.035
+        ],
+        [
+          0.0137,
+          0.0
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "AV post 1",
+      "replace_gl": false
+    },
+    {
+      "a": "AV post 1",
+      "b": "PCB EPS",
+      "g": 0.16,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.0137,
+          0.0
+        ],
+        [
+          -0.035,
+          -0.035
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "AV post 1",
+      "replace_gl": false
+    },
+    {
+      "a": "PCB AV",
+      "b": "AV post 2",
+      "g": 0.16,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.035,
+          -0.035
+        ],
+        [
+          0.0137,
+          0.0
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "AV post 2",
+      "replace_gl": false
+    },
+    {
+      "a": "AV post 2",
+      "b": "PCB EPS",
+      "g": 0.16,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.0137,
+          0.0
+        ],
+        [
+          0.035,
+          -0.035
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "AV post 2",
+      "replace_gl": false
+    },
+    {
+      "a": "PCB AV",
+      "b": "AV post 3",
+      "g": 0.16,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.035,
+          0.035
+        ],
+        [
+          0.0137,
+          0.0
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "AV post 3",
+      "replace_gl": false
+    },
+    {
+      "a": "AV post 3",
+      "b": "PCB EPS",
+      "g": 0.16,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.0137,
+          0.0
+        ],
+        [
+          0.035,
+          0.035
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "AV post 3",
+      "replace_gl": false
+    },
+    {
+      "a": "PCB AV",
+      "b": "AV post 4",
+      "g": 0.16,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.035,
+          0.035
+        ],
+        [
+          0.0137,
+          0.0
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "AV post 4",
+      "replace_gl": false
+    },
+    {
+      "a": "AV post 4",
+      "b": "PCB EPS",
+      "g": 0.16,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.0137,
+          0.0
+        ],
+        [
+          -0.035,
+          0.035
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M3",
+      "thread": "Tapped hole",
+      "spacer": "AV post 4",
+      "replace_gl": false
+    },
+    {
+      "a": "MPPT",
+      "b": "PCB EPS",
+      "g": 0.55,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [],
+      "kind": "",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "DC-DC",
+      "b": "PCB EPS",
+      "g": 0.65,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [],
+      "kind": "",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "BMS",
+      "b": "PCB EPS",
+      "g": 0.28,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [],
+      "kind": "",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Power header",
+      "b": "PCB EPS",
+      "g": 0.15,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [],
+      "kind": "",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "OBC",
+      "b": "PCB AV",
+      "g": 0.75,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [],
+      "kind": "",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Memory",
+      "b": "PCB AV",
+      "g": 0.24,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [],
+      "kind": "",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Radio",
+      "b": "PCB AV",
+      "g": 0.58,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [],
+      "kind": "",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "ADCS",
+      "b": "PCB AV",
+      "g": 0.45,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [],
+      "kind": "",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Data header",
+      "b": "PCB AV",
+      "g": 0.12,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [],
+      "kind": "",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "BMS",
+      "b": "Battery A",
+      "g": 0.002,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [],
+      "kind": "",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "BMS",
+      "b": "Battery B",
+      "g": 0.002,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [],
+      "kind": "",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Radio",
+      "b": "S-band patch",
+      "g": 0.018,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [],
+      "kind": "",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "PCB AV",
+      "b": "Rail 4",
+      "g": 0.16,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.036,
+          0.033
+        ],
+        [
+          0.018,
+          0.0039
+        ]
+      ],
+      "kind": "Strap",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "Detector",
+      "b": "PCB PL",
+      "g": 0.32,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [],
+      "kind": "",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "ASIC",
+      "b": "PCB PL",
+      "g": 0.16,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [],
+      "kind": "",
+      "fastener": "",
+      "thread": "",
+      "spacer": "",
+      "replace_gl": false
+    },
+    {
+      "a": "PCB AV",
+      "b": "PL post 1",
+      "g": 0.11,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.027,
+          -0.024
+        ],
+        [
+          -0.0067,
+          0.0
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M2",
+      "thread": "",
+      "spacer": "PL post 1",
+      "replace_gl": false
+    },
+    {
+      "a": "PCB PL",
+      "b": "PL post 1",
+      "g": 0.11,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.027,
+          -0.024
+        ],
+        [
+          0.0067,
+          0.0
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M2",
+      "thread": "",
+      "spacer": "PL post 1",
+      "replace_gl": false
+    },
+    {
+      "a": "PCB AV",
+      "b": "PL post 2",
+      "g": 0.11,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.027,
+          0.024
+        ],
+        [
+          -0.0067,
+          0.0
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M2",
+      "thread": "",
+      "spacer": "PL post 2",
+      "replace_gl": false
+    },
+    {
+      "a": "PCB PL",
+      "b": "PL post 2",
+      "g": 0.11,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          -0.027,
+          0.024
+        ],
+        [
+          0.0067,
+          0.0
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M2",
+      "thread": "",
+      "spacer": "PL post 2",
+      "replace_gl": false
+    },
+    {
+      "a": "PCB AV",
+      "b": "PL post 3",
+      "g": 0.11,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.027,
+          -0.024
+        ],
+        [
+          -0.0067,
+          0.0
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M2",
+      "thread": "",
+      "spacer": "PL post 3",
+      "replace_gl": false
+    },
+    {
+      "a": "PCB PL",
+      "b": "PL post 3",
+      "g": 0.11,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.027,
+          -0.024
+        ],
+        [
+          0.0067,
+          0.0
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M2",
+      "thread": "",
+      "spacer": "PL post 3",
+      "replace_gl": false
+    },
+    {
+      "a": "PCB AV",
+      "b": "PL post 4",
+      "g": 0.11,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.027,
+          0.024
+        ],
+        [
+          -0.0067,
+          0.0
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M2",
+      "thread": "",
+      "spacer": "PL post 4",
+      "replace_gl": false
+    },
+    {
+      "a": "PCB PL",
+      "b": "PL post 4",
+      "g": 0.11,
+      "gr": 0.0,
+      "area": 0.0,
+      "length": 0.0,
+      "h": 0.0,
+      "resistance": 0.0,
+      "material": "Aluminium",
+      "direction": "In-plane",
+      "mli_eps": 0.0,
+      "pins": [
+        [
+          0.027,
+          0.024
+        ],
+        [
+          0.0067,
+          0.0
+        ]
+      ],
+      "kind": "Screw",
+      "fastener": "M2",
+      "thread": "",
+      "spacer": "PL post 4",
+      "replace_gl": false
+    }
+  ],
+  "cases": [
+    {
+      "name": "Cold / passive",
+      "mode": "transient",
+      "duration": 5668.144369061165,
+      "dt": 30,
+      "tolerance": 1e-06,
+      "environment": true,
+      "altitude_km": 500,
+      "eccentricity": 0.0,
+      "inclination": 90,
+      "phase": 0.0,
+      "attitude": "Nadir",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "spin_axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "spin_rate": 0.05,
+      "tumble_rates": [
+        0.02,
+        0.04,
+        0.01
+      ],
+      "sun": [
+        1,
+        0,
+        0
+      ],
+      "solar": 1316,
+      "albedo": 0.2,
+      "ir": 240,
+      "space": 3.0,
+      "eol": false,
+      "parts": {
+        "Radio": {
+          "profile": [
+            [
+              0,
+              0.045
+            ],
+            [
+              840,
+              0.045
+            ],
+            [
+              900,
+              1.25
+            ],
+            [
+              1200,
+              1.25
+            ],
+            [
+              1260,
+              0.045
+            ],
+            [
+              5668.144369061165,
+              0.045
+            ]
+          ]
+        },
+        "Detector": {
+          "profile": [
+            [
+              0,
+              0.028
+            ],
+            [
+              480,
+              0.028
+            ],
+            [
+              540,
+              0.51
+            ],
+            [
+              900,
+              0.51
+            ],
+            [
+              960,
+              0.028
+            ],
+            [
+              3660,
+              0.028
+            ],
+            [
+              3720,
+              0.51
+            ],
+            [
+              4260,
+              0.51
+            ],
+            [
+              4320,
+              0.028
+            ],
+            [
+              5668.144369061165,
+              0.028
+            ]
+          ]
+        }
+      },
+      "materials": {},
+      "coatings": {},
+      "radiation": {},
+      "steady_solver": "Auto",
+      "transient_solver": "BDF",
+      "integration_step": 0.0
+    },
+    {
+      "name": "Cold / heated",
+      "mode": "transient",
+      "duration": 5668.144369061165,
+      "dt": 30,
+      "tolerance": 1e-06,
+      "environment": true,
+      "altitude_km": 500,
+      "eccentricity": 0.0,
+      "inclination": 90,
+      "phase": 0.0,
+      "attitude": "Nadir",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "spin_axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "spin_rate": 0.05,
+      "tumble_rates": [
+        0.02,
+        0.04,
+        0.01
+      ],
+      "sun": [
+        1,
+        0,
+        0
+      ],
+      "solar": 1316,
+      "albedo": 0.2,
+      "ir": 240,
+      "space": 3.0,
+      "eol": false,
+      "parts": {
+        "Radio": {
+          "profile": [
+            [
+              0,
+              0.045
+            ],
+            [
+              840,
+              0.045
+            ],
+            [
+              900,
+              1.25
+            ],
+            [
+              1200,
+              1.25
+            ],
+            [
+              1260,
+              0.045
+            ],
+            [
+              5668.144369061165,
+              0.045
+            ]
+          ]
+        },
+        "Detector": {
+          "profile": [
+            [
+              0,
+              0.028
+            ],
+            [
+              480,
+              0.028
+            ],
+            [
+              540,
+              0.51
+            ],
+            [
+              900,
+              0.51
+            ],
+            [
+              960,
+              0.028
+            ],
+            [
+              3660,
+              0.028
+            ],
+            [
+              3720,
+              0.51
+            ],
+            [
+              4260,
+              0.51
+            ],
+            [
+              4320,
+              0.028
+            ],
+            [
+              5668.144369061165,
+              0.028
+            ]
+          ]
+        },
+        "Battery A": {
+          "profile": [
+            [
+              0,
+              0.03
+            ],
+            [
+              1680,
+              0.03
+            ],
+            [
+              1740,
+              0.405
+            ],
+            [
+              4440,
+              0.405
+            ],
+            [
+              4500,
+              0.03
+            ],
+            [
+              5668.144369061165,
+              0.03
+            ]
+          ]
+        },
+        "Battery B": {
+          "profile": [
+            [
+              0,
+              0.03
+            ],
+            [
+              1680,
+              0.03
+            ],
+            [
+              1740,
+              0.405
+            ],
+            [
+              4440,
+              0.405
+            ],
+            [
+              4500,
+              0.03
+            ],
+            [
+              5668.144369061165,
+              0.03
+            ]
+          ]
+        }
+      },
+      "materials": {},
+      "coatings": {},
+      "radiation": {},
+      "steady_solver": "Auto",
+      "transient_solver": "BDF",
+      "integration_step": 0.0
+    },
+    {
+      "name": "Hot / passive",
+      "mode": "transient",
+      "duration": 5668.144369061165,
+      "dt": 30,
+      "tolerance": 1e-06,
+      "environment": true,
+      "altitude_km": 500,
+      "eccentricity": 0.0,
+      "inclination": 90,
+      "phase": 0.0,
+      "attitude": "Nadir",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "spin_axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "spin_rate": 0.05,
+      "tumble_rates": [
+        0.02,
+        0.04,
+        0.01
+      ],
+      "sun": [
+        0.078459095727845,
+        -0.996917333733128,
+        0.0
+      ],
+      "solar": 1428,
+      "albedo": 0.4,
+      "ir": 260,
+      "space": 3.0,
+      "eol": false,
+      "parts": {
+        "Radio": {
+          "profile": [
+            [
+              0,
+              0.045
+            ],
+            [
+              840,
+              0.045
+            ],
+            [
+              900,
+              1.25
+            ],
+            [
+              1200,
+              1.25
+            ],
+            [
+              1260,
+              0.045
+            ],
+            [
+              5668.144369061165,
+              0.045
+            ]
+          ]
+        },
+        "Detector": {
+          "profile": [
+            [
+              0,
+              0.028
+            ],
+            [
+              480,
+              0.028
+            ],
+            [
+              540,
+              0.51
+            ],
+            [
+              900,
+              0.51
+            ],
+            [
+              960,
+              0.028
+            ],
+            [
+              3660,
+              0.028
+            ],
+            [
+              3720,
+              0.51
+            ],
+            [
+              4260,
+              0.51
+            ],
+            [
+              4320,
+              0.028
+            ],
+            [
+              5668.144369061165,
+              0.028
+            ]
+          ]
+        }
+      },
+      "materials": {},
+      "coatings": {},
+      "radiation": {},
+      "steady_solver": "Auto",
+      "transient_solver": "BDF",
+      "integration_step": 0.0
+    }
+  ],
+  "materials": {
+    "Aluminium": {
+      "rho": 2700,
+      "cp": 900,
+      "k": 167,
+      "cp_slope": 0.0,
+      "k_slope": 0.0,
+      "source": "Illustrative, unverified",
+      "k_through": null
+    },
+    "Copper": {
+      "rho": 8960,
+      "cp": 385,
+      "k": 390,
+      "cp_slope": 0.0,
+      "k_slope": 0.0,
+      "source": "Illustrative, unverified",
+      "k_through": null
+    },
+    "Electronics": {
+      "rho": 1800,
+      "cp": 800,
+      "k": 1.5,
+      "cp_slope": 0.0,
+      "k_slope": 0.0,
+      "source": "Illustrative, unverified",
+      "k_through": null
+    },
+    "Battery": {
+      "rho": 2300,
+      "cp": 1000,
+      "k": 2.0,
+      "cp_slope": 0.0,
+      "k_slope": 0.0,
+      "source": "Illustrative, unverified",
+      "k_through": null
+    },
+    "CFRP": {
+      "rho": 1600,
+      "cp": 850,
+      "k": 5.0,
+      "cp_slope": 0.0,
+      "k_slope": 0.0,
+      "source": "Illustrative, unverified",
+      "k_through": null
+    },
+    "PCB laminate": {
+      "rho": 1850,
+      "cp": 900,
+      "k": 12,
+      "cp_slope": 0.0,
+      "k_slope": 0.0,
+      "source": "Illustrative, unverified",
+      "k_through": 0.5
+    },
+    "Solar laminate": {
+      "rho": 2100,
+      "cp": 830,
+      "k": 14,
+      "cp_slope": 0.0,
+      "k_slope": 0.0,
+      "source": "Illustrative, unverified",
+      "k_through": 0.6
+    },
+    "Ceramic": {
+      "rho": 3300,
+      "cp": 750,
+      "k": 18,
+      "cp_slope": 0.0,
+      "k_slope": 0.0,
+      "source": "Illustrative, unverified",
+      "k_through": null
+    }
+  },
+  "coatings": {
+    "White": {
+      "alpha": 0.18,
+      "epsilon": 0.86,
+      "alpha_eol": 0.32,
+      "epsilon_eol": 0.84,
+      "uncertainty": null,
+      "source": "Illustrative, opaque diffuse, unverified",
+      "valid_K": null
+    },
+    "Black": {
+      "alpha": 0.94,
+      "epsilon": 0.9,
+      "alpha_eol": 0.96,
+      "epsilon_eol": 0.88,
+      "uncertainty": null,
+      "source": "Illustrative, opaque diffuse, unverified",
+      "valid_K": null
+    },
+    "Solar": {
+      "alpha": 0.72,
+      "epsilon": 0.82,
+      "alpha_eol": 0.78,
+      "epsilon_eol": 0.8,
+      "uncertainty": null,
+      "source": "Illustrative, opaque diffuse, unverified",
+      "valid_K": null
+    },
+    "Foil": {
+      "alpha": 0.2,
+      "epsilon": 0.055,
+      "alpha_eol": 0.28,
+      "epsilon_eol": 0.07,
+      "uncertainty": null,
+      "source": "Illustrative, opaque diffuse, unverified",
+      "valid_K": null
+    },
+    "OSR": {
+      "alpha": 0.09,
+      "epsilon": 0.83,
+      "alpha_eol": 0.16,
+      "epsilon_eol": 0.81,
+      "uncertainty": null,
+      "source": "Illustrative, opaque diffuse, unverified",
+      "valid_K": null
+    },
+    "Anodised trim": {
+      "alpha": 0.26,
+      "epsilon": 0.17,
+      "alpha_eol": 0.3,
+      "epsilon_eol": 0.2,
+      "uncertainty": null,
+      "source": "Illustrative, opaque diffuse, unverified",
+      "valid_K": null
+    }
+  },
+  "mesh": 0.025,
+  "curved": 24,
+  "max_elements": 100000,
+  "rays": 2048,
+  "seed": 41,
+  "device": "auto",
+  "fdm": {
+    "pitch_mm": 14.0,
+    "merge_mm": 1.5,
+    "gap_mm": 2.5
+  },
+  "version": 1,
+  "views": {
+    "Cutaway": {
+      "groups": [
+        "Solar panels",
+        "Frame",
+        "Baseplate",
+        "Battery",
+        "Standoffs",
+        "Power",
+        "Avionics",
+        "Payload"
+      ],
+      "hide": [
+        "Solar -Y",
+        "Solar +X",
+        "Rail 2"
+      ]
+    },
+    "Stack": {
+      "groups": [
+        "Battery",
+        "Standoffs",
+        "Power",
+        "Avionics",
+        "Payload"
+      ]
+    }
+  }
+}
